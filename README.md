@@ -328,11 +328,9 @@ The power sharing architecture is below shown in Figure as an illustration. The 
 
 ## 7. Extreme Function: Over-Provisioning of Power
 
-We have conducted data research in several provinces and cities with high domestic load, as well as in countries with high international load. It was found that multiple sectors of the same site rarely reaches the maximum service load simultaneously. For sites with less than 80% load, the maximum load at any given time is only about 60% to 70% of the site’s theoretical maximum load.
+There was a conducted data research in several provinces and cities with high domestic load, as well as in countries with high international load. It was found that multiple sectors of the same site rarely reaches the maximum service load simultaneously. For sites with less than 80% load, the maximum load at any given time is only about 60% to 70% of the site’s theoretical maximum load.
 
 Based on this survey data, another extreme function of inter-sector power sharing is the over-provisioning of the sector’s maximum rated power. The total power of the three-sector RRU resource pool remains unchanged. The maximum rated power of one or all sectors can be configured to the maximum hardware power of a single sector. Although the total configured power for the three sectors exceeds the total power of the resource pool, as long as the service load of the entire site is not high, even if one sector reaches its maximum power output due to a high service load, the actual total output power of the three-sector RRU does not exceed the resource pool limit. This function is especially applicable to general urban and rural areas with low service loads. Base station coverage and services can be implemented in accordance with the maximum power of each sector, effectively improving coverage and cell capacity.
-
-
 
 ## 8. Use Cases for Power Pooling
 
