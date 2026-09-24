@@ -1,5 +1,5 @@
 # PA Power Pooling in RAN
-Sector Power Pooling for RAN Node 5G/6G
+FR1 based Sector Power Pooling for RAN Node 5G/6G
 
 # Sector Carrier Power Pooling: Technical Architecture & Design Specification
 
