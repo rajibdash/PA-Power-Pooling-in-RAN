@@ -324,9 +324,6 @@ A single RRU supports three sectors, creating physical channels for power sharin
 
 The power sharing architecture is shown in Fig. 1. The network consists of the RRU, EMS, and baseband controller. The sharing switch and the sharable power for each sector are set on the EMS. The baseband controller calculates the remaining power for each carrier based on the service load of each sector and flexibly allocates the remaining power to one or more sectors as needed. As the transmit power of the borrowing sector increases, the signal-to-noise ratio (SNR) of the users within the sector is enhanced, boosting the throughput of a single user and the total sector capacity by 10% to 20%. Inter-sector power allocation can adjust at transmission time interval (TTI) levels as needed, ensuring that power can be borrowed and returned with no impact on the power requirements of burst services in the sector.
 
-```
-
-```
 
 ## 7. Extreme Function: Over-Provisioning of Power
 
